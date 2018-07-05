@@ -32,6 +32,11 @@ After Modifying.
 ![AfterModifying](https://github.com/bmmuffy/superGroupAssessment/blob/master/AfterModifyingAdding.png)
 
 
+Tests running:
+
+![tests](https://github.com/bmmuffy/superGroupAssessment/blob/master/TestsRunning.png)
+
+
 
 
 
